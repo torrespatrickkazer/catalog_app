@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: '1',
+    name: 'Wireless Headphones',
+    price: 2499.00,
+    category: 'Audio',
+    imagePath: 'assets/images/item1.jpg',
+    description: 'Over-ear wireless headphones with clear sound and soft ear cushions.',
+  ),
+  Product(
+    id: '2',
+    name: 'Mechanical Keyboard',
+    price: 3200.00,
+    category: 'Peripherals',
+    imagePath: 'assets/images/item2.jpg',
+    description: 'Compact mechanical keyboard with tactile switches for daily typing.',
+  ),
+  Product(
+    id: '3',
+    name: 'Gaming Mouse',
+    price: 1450.00,
+    category: 'Peripherals',
+    imagePath: 'assets/images/item3.jpg',
+    description: 'Lightweight ergonomic mouse with adjustable DPI buttons.',
+  ),
+  Product(
+    id: '4',
+    name: 'USB-C Hub',
+    price: 1190.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/item4.jpg',
+    description: 'Multi-port adapter with HDMI, USB ports, and card reader.',
+  ),
+  Product(
+    id: '5',
+    name: 'Portable Speaker',
+    price: 1850.00,
+    category: 'Audio',
+    imagePath: 'assets/images/item5.jpg',
+    description: 'Compact Bluetooth speaker built for clear everyday playback.',
+  ),
+  Product(
+    id: '6',
+    name: 'Laptop Stand',
+    price: 980.00,
+    category: 'Desk Setup',
+    imagePath: 'assets/images/item6.jpg',
+    description: 'Elevated aluminum stand that improves typing angle and airflow.',
+  ),
+  Product(
+    id: '7',
+    name: 'Webcam HD',
+    price: 1650.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/item7.jpg',
+    description: 'Desktop camera for clear video calls and online classes.',
+  ),
+  Product(
+    id: '8',
+    name: 'Desk Lamp',
+    price: 890.00,
+    category: 'Desk Setup',
+    imagePath: 'assets/images/item8.jpg',
+    description: 'Adjustable study lamp with warm and cool lighting modes.',
+  ),
+];
